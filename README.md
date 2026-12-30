@@ -6,6 +6,8 @@
 
 **Generate anywhere. Sound better everywhere.**
 
+**Live demo: [voxamaster.vercel.app](https://voxamaster.vercel.app/)** — try it in your browser, no install.
+
 A browser-only voiceover enhancement demo: drop in an AI-generated narration, hear Original vs Enhanced side by side, and export the mastered WAV — all processed locally in your browser. No uploads, no account, no payment service.
 
 ## What it does
