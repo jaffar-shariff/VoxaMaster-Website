@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Test checkout · VoxaMaster</title>
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css">
+<style>
+body{background:#f5f5f1;color:#171717;font:16px/1.5 system-ui}
+main{max-width:550px;margin:6vh auto;padding:24px}
+main h1{font:650 clamp(34px,6vw,54px)/1.04 system-ui;letter-spacing:-.06em;margin:32px 0 14px}
+main p{font:inherit;margin:15px 0}main .logo{font-size:22px}
+fieldset{border:0;margin:24px 0;min-width:0;padding:0}
+label{display:flex;align-items:center;gap:12px;background:white;padding:18px;border:2px solid transparent;border-radius:16px;margin-top:10px;cursor:pointer}
+label:has(:checked){border-color:#f65316}input{accent-color:#ec5018}strong{margin-left:auto}
+main button.pill{width:100%;background:#171717;color:white}button:disabled{opacity:.5;cursor:default}
+#status{color:#893510;font-weight:600}main small{display:block;color:#505050;font-size:14px}small a{text-decoration:underline}
+</style><script defer src="/checkout/checkout.js"></script></head>
+<body><main>
+<a class="logo" href="/#plans"><img src="/mark.svg" alt="">VoxaMaster</a>
+<h1>Test checkout</h1>
+<p>Paddle sandbox only. No money moves and no extension access changes. Use test details only.</p>
+<fieldset disabled><legend>One-time passes · USD · No renewal</legend>
+<label><input type="radio" name="plan" value="monthly" checked>30 days<strong>$2.99</strong></label>
+<label><input type="radio" name="plan" value="annual">365 days<strong>$19.99</strong></label>
+</fieldset>
+<button class="pill" disabled>Open test checkout</button>
+<p id="status" role="status">Checking sandbox settings…</p>
+<small>Opening checkout loads <a href="https://www.paddle.com/legal/privacy">Paddle</a>. Paddle receives checkout details. Your audio stays on your device. <a href="/#plans">Return to pricing</a></small>
+</main></body></html>
